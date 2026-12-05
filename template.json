@@ -1,5 +1,5 @@
 {
-  "name": "CTFd 3.8 Capture The Flag",
+  "name": "CTFd Capture The Flag Platform",
   "description": "CTF platform with MariaDB and Redis, admin pre-created, no open setup page",
   "category": "Other",
   "tags": [
@@ -260,5 +260,6 @@
       "cronSchedule": null,
       "preDeployCommand": null
     }
-  }
+  },
+  "idSeed": "CTFd 3.8 Capture The Flag"
 }

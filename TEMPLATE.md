@@ -1,6 +1,6 @@
-# CTFd 3.8 Capture The Flag: composer spec
+# CTFd Capture The Flag Platform: composer spec
 
-Listing name: **CTFd 3.8 Capture The Flag**
+Listing name: **CTFd Capture The Flag Platform**
 Description (74 chars): CTF platform with MariaDB and Redis, admin pre-created, no open setup page
 Category: Other. Icon: `https://cdn.jsdelivr.net/gh/CTFd/CTFd@3.8.9/CTFd/themes/core/static/img/logo.png`
 Repository: `baranberkay96/ctfd-railway` (this folder is the repo root).
